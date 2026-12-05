@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registro - Mi Tienda</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav id="navbar" class="navbar"></nav>
+  <main>
+    <section class="tarjeta form-auth">
+      <h1>Crear cuenta</h1>
+      <p id="error" class="mensaje-error"></p>
+      <form id="form-registro" novalidate>
+        <div class="campo"><label for="nombre">Nombre</label><input type="text" id="nombre" autocomplete="name"></div>
+        <div class="campo"><label for="email">Email</label><input type="email" id="email" autocomplete="email"></div>
+        <div class="campo"><label for="password">Contraseña (mínimo 6 caracteres)</label><input type="password" id="password" autocomplete="new-password"></div>
+        <div class="campo"><label for="confirmar">Confirmar contraseña</label><input type="password" id="confirmar" autocomplete="new-password"></div>
+        <button class="btn" type="submit">Registrarme</button>
+      </form>
+      <p>¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a></p>
+    </section>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/registro.js"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+/* Estilos globales del grupo. Cada integrante agrega sus secciones con un comentario de cabecera. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; }
