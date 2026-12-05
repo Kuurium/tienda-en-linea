@@ -76,10 +76,10 @@ Archivos propios: `seed.js`, `frontend/admin.html` y su JS, `README.md`, informe
 
 ## 5. Orden recomendado
 
-1. Hoy: el Integrante 1 sube el repo base y todos hacen `clone` y arrancan el servidor.
-2. Semana 1: cada uno en su rama. El frontend puede avanzar con datos de prueba mientras la API se termina.
-3. Semana 2: integración, pruebas cruzadas y arreglo de errores en consola.
-4. Final: descomprimir el `.zip` en otra carpeta y seguir el README paso a paso; grabar el video.
+1. el Integrante 1 sube el repo base y todos hacen `clone` y arrancan el servidor.
+2. cada uno en su rama. El frontend puede avanzar con datos de prueba mientras la API se termina.
+3. integración, pruebas cruzadas y arreglo de errores en consola.
+4. descomprimir el `.zip` en otra carpeta y seguir el README paso a paso; grabar el video.
 
 ## 6. Entrega (recordatorio)
 
