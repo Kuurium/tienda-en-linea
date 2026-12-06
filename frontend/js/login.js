@@ -1,23 +1,38 @@
-renderNavbar();
+const formulario = document.getElementById('form-login');
+const mensaje = document.getElementById('mensaje');
+const boton = document.getElementById('btn-login');
 
-if (new URLSearchParams(window.location.search).get('registrado')) {
-  document.getElementById('aviso').textContent = 'Cuenta creada. Ya puedes iniciar sesión.';
-}
+const mostrarMensaje = (texto, tipo) => {
+  mensaje.textContent = texto;
+  mensaje.className = tipo;
+};
 
-document.getElementById('form-login').addEventListener('submit', async (e) => {
-  e.preventDefault();
-  const error = document.getElementById('error');
-  error.textContent = '';
+const destinoSegunRol = (usuario) =>
+  usuario.rol === 'admin' ? 'admin.html' : 'index.html';
+
+formulario.addEventListener('submit', async (evento) => {
+  evento.preventDefault();
+  mostrarMensaje('', '');
+
   const email = document.getElementById('email').value.trim();
   const password = document.getElementById('password').value;
 
-  if (!email || !password) { error.textContent = 'Completa el email y la contraseña'; return; }
+  if (!email || !password) {
+    mostrarMensaje('Escribe tu correo y tu contraseña', 'error');
+    return;
+  }
 
+  boton.disabled = true;
+  localStorage.removeItem('token');
   try {
-    const { token, usuario } = await apiFetch('/auth/login', { method: 'POST', body: { email, password } });
-    Sesion.guardar(token, usuario);
-    window.location.href = usuario.rol === 'admin' ? 'admin.html' : 'index.html';
+    const datos = await apiFetch('/auth/login', {
+      method: 'POST',
+      cuerpo: { email, password }
+    });
+    guardarSesion(datos.token, datos.usuario);
+    window.location.href = destinoSegunRol(datos.usuario);
   } catch (err) {
-    error.textContent = err.message;
+    mostrarMensaje(err.message, 'error');
+    boton.disabled = false;
   }
 });
