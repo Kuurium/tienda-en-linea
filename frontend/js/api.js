@@ -72,3 +72,8 @@ const urlImagen = (ruta) => {
   if (ruta.startsWith('http')) return ruta;
   return `${API_URL}/${ruta}`;
 };
+
+const escapeHtml = (texto) =>
+  String(texto ?? '').replace(/[&<>"']/g, (c) => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[c]));
