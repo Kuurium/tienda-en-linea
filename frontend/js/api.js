@@ -66,3 +66,9 @@ const apiFetch = async (ruta, { method = 'GET', cuerpo } = {}) => {
   }
   return datos;
 };
+
+const urlImagen = (ruta) => {
+  if (!ruta) return '';
+  if (ruta.startsWith('http')) return ruta;
+  return `${API_URL}/${ruta}`;
+};
