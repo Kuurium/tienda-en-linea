@@ -110,3 +110,100 @@ body {
     min-height: 1.5rem;
     margin: 0.75rem 0;
 }
+
+/* Carrito */
+.carrito,
+.pedidos {
+    max-width: 760px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.carrito-item,
+.pedido {
+    margin-bottom: 1rem;
+    padding: 1rem;
+    background: #fff;
+    border: 1px solid var(--color-borde);
+    border-radius: 10px;
+}
+
+.carrito-item {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.carrito-item img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.carrito-item div {
+    flex: 1;
+}
+
+.carrito-item h2,
+.pedido h2 {
+    margin: 0;
+    font-size: 1.05rem;
+}
+
+.carrito-item input {
+    width: 5rem;
+    margin-left: 0.5rem;
+    padding: 0.4rem;
+    border: 1px solid var(--color-borde);
+    border-radius: 6px;
+}
+
+.carrito button {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--color-primario);
+    border-radius: 6px;
+    background: var(--color-primario);
+    color: #fff;
+    cursor: pointer;
+}
+
+.carrito button.carrito-quitar {
+    background: transparent;
+    color: var(--color-primario);
+}
+
+.carrito button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#resumen-carrito {
+    text-align: right;
+    font-size: 1.2rem;
+}
+
+/* Pedidos */
+.pedido header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.pedido-estado {
+    padding: 0.2rem 0.7rem;
+    border-radius: 999px;
+    background: #fef3c7;
+    text-transform: capitalize;
+}
+
+.pedido-estado.enviado { background: #dbeafe; }
+.pedido-estado.entregado { background: #dcfce7; }
+
+.pedido-total {
+    margin-bottom: 0;
+    font-weight: 600;
+    text-align: right;
+}
