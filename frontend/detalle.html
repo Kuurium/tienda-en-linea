@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="data:,">
+  <title>Detalle del producto - Tienda en línea</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav id="navbar"></nav>
+
+  <main class="detalle">
+    <a href="index.html" class="detalle-volver">&larr; Volver al catálogo</a>
+
+    <p id="aviso" class="catalogo-aviso" role="status">Cargando producto...</p>
+
+    <article id="producto" class="detalle-producto" hidden>
+      <img id="detalle-imagen" src="" alt="">
+      <div class="detalle-info">
+        <span id="detalle-categoria" class="tarjeta-categoria"></span>
+        <h1 id="detalle-nombre"></h1>
+        <p id="detalle-precio" class="detalle-precio"></p>
+        <p id="detalle-descripcion"></p>
+        <p id="detalle-stock" class="detalle-stock"></p>
+
+        <div id="zona-compra" class="detalle-compra">
+          <label for="cantidad">Cantidad</label>
+          <input type="number" id="cantidad" min="1" step="1" value="1">
+          <button type="button" id="btn-agregar" class="boton">Agregar al carrito</button>
+        </div>
+        <p id="mensaje-compra" role="alert"></p>
+      </div>
+    </article>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/detalle.js"></script>
+</body>
+</html>
