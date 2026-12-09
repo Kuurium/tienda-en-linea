@@ -7,6 +7,7 @@ const { crear, misPedidos } = require('../controllers/pedidoController');
 router.post('/', verificarToken, soloCliente, crear);
 router.get('/mis-pedidos', verificarToken, soloCliente, misPedidos); // antes de cualquier /:id
 
-// TODO (Integrante 4): GET /, PUT /:id/estado
+router.get('/', verificarToken, soloAdmin, listarTodos);
+router.put('/:id/estado', verificarToken, soloAdmin, cambiarEstado);
 
 module.exports = router;
