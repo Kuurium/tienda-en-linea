@@ -1,8 +1,6 @@
 const express = require('express');
 const router = express.Router();
 const verificarToken = require('../middlewares/auth');
-const { soloCliente } = require('../middlewares/rol');
-const { crear, misPedidos } = require('../controllers/pedidoController');
 const { soloCliente, soloAdmin } = require('../middlewares/rol');
 const { crear, misPedidos, listarTodos, cambiarEstado } = require('../controllers/pedidoController');
 
