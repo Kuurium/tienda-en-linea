@@ -3,16 +3,36 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tienda en línea</title>
+  <link rel="icon" href="data:,">
+  <title>Catálogo - Tienda en línea</title>
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <nav id="navbar"></nav>
 
-  <h1>Tienda en línea</h1>
-  <p>Catálogo pendiente (Integrante 2).</p>
+  <main class="catalogo">
+    <h1>Catálogo</h1>
+
+    <form id="filtros" class="catalogo-filtros" role="search">
+      <label for="buscar">Buscar por nombre</label>
+      <input type="search" id="buscar" placeholder="Ej. mouse" autocomplete="off">
+
+      <label for="categoria">Categoría</label>
+      <select id="categoria">
+        <option value="">Todas</option>
+      </select>
+
+      <button type="button" id="btn-limpiar" class="boton boton-secundario">Limpiar</button>
+    </form>
+
+    <p id="aviso" class="catalogo-aviso" role="status">Cargando productos...</p>
+    <p id="mensaje-carrito" class="catalogo-mensaje" role="status"></p>
+    <section id="lista-productos" class="catalogo-grid" aria-live="polite"></section>
+  </main>
 
   <script src="js/api.js"></script>
   <script src="js/navbar.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/catalogo.js"></script>
 </body>
 </html>

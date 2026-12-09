@@ -249,3 +249,222 @@ body {
 .estado-entregado { background: #dcfce7; }
 
 @media (max-width: 640px) { .admin-form { grid-template-columns: 1fr; } }
+
+/* Catálogo */
+[hidden] { display: none !important; }
+
+.catalogo,
+.detalle {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem 3rem;
+}
+
+.catalogo-filtros {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem 0.75rem;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background: #fff;
+    border: 1px solid var(--color-borde);
+    border-radius: 10px;
+}
+
+.catalogo-filtros label {
+    font-weight: 600;
+}
+
+.catalogo-filtros input,
+.catalogo-filtros select {
+    padding: 0.5rem 0.7rem;
+    border: 1px solid var(--color-borde);
+    border-radius: 6px;
+    font: inherit;
+    background: #fff;
+}
+
+.catalogo-filtros input[type="search"] {
+    flex: 1 1 200px;
+    min-width: 160px;
+}
+
+.catalogo-filtros input:focus,
+.catalogo-filtros select:focus {
+    outline: 2px solid var(--color-primario);
+    border-color: transparent;
+}
+
+.catalogo-aviso {
+    padding: 1.5rem;
+    text-align: center;
+    color: #6b7280;
+}
+
+.catalogo-mensaje {
+    min-height: 1.5rem;
+    margin: 0 0 1rem;
+}
+
+.catalogo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 1.25rem;
+}
+
+.tarjeta {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    background: #fff;
+    border: 1px solid var(--color-borde);
+    border-radius: 10px;
+    transition: box-shadow 0.15s;
+}
+
+.tarjeta:hover {
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.tarjeta-enlace {
+    color: inherit;
+    text-decoration: none;
+}
+
+.tarjeta img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+    background: #e5e7eb;
+}
+
+.tarjeta h2 {
+    margin: 0.4rem 0;
+    font-size: 1.05rem;
+}
+
+.tarjeta-categoria {
+    display: inline-block;
+    margin-top: 0.75rem;
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    background: #dbeafe;
+    color: #1e40af;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.tarjeta-precio {
+    margin: 0.25rem 0;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.tarjeta-stock {
+    margin: 0 0 0.75rem;
+    font-size: 0.85rem;
+    color: #4b5563;
+}
+
+.sin-stock {
+    color: #b00020;
+    font-weight: 600;
+}
+
+.tarjeta .boton {
+    margin-top: auto;
+}
+
+.boton {
+    padding: 0.6rem 1rem;
+    border: none;
+    border-radius: 6px;
+    background: var(--color-primario);
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.boton:hover:not(:disabled) {
+    filter: brightness(0.9);
+}
+
+.boton:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.boton-secundario {
+    background: #fff;
+    color: var(--color-texto);
+    border: 1px solid var(--color-borde);
+}
+
+.detalle-volver {
+    display: inline-block;
+    margin-bottom: 1rem;
+    color: var(--color-primario);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.detalle-producto {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 2rem;
+    padding: 1.5rem;
+    background: #fff;
+    border: 1px solid var(--color-borde);
+    border-radius: 10px;
+}
+
+.detalle-producto img {
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+    background: #e5e7eb;
+}
+
+.detalle-info h1 {
+    margin: 0.5rem 0;
+}
+
+.detalle-precio {
+    margin: 0.25rem 0 1rem;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.detalle-stock {
+    font-weight: 600;
+}
+
+.detalle-compra {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.detalle-compra input {
+    width: 80px;
+    padding: 0.5rem;
+    border: 1px solid var(--color-borde);
+    border-radius: 6px;
+    font: inherit;
+}
+
+#mensaje-compra {
+    min-height: 1.5rem;
+    margin-top: 0.75rem;
+}
+
+@media (max-width: 700px) {
+    .detalle-producto {
+        grid-template-columns: 1fr;
+    }
+}
