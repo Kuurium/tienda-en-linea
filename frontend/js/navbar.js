@@ -6,10 +6,10 @@ const dibujarNavbar = () => {
   let enlaces = '<a href="index.html">Catálogo</a>';
 
   if (!usuario){
-    enlaces += '<a href="login.html">Inciar sesión</a>';
+    enlaces += '<a href="login.html">Iniciar sesión</a>';
     enlaces += '<a href="registro.html">Registrarse</a>';
   } else if (usuario.rol === 'admin'){
-    enlaces += '<a href="admin.html">Panel de administracion</a>';
+    enlaces += '<a href="admin.html">Panel de administración</a>';
     enlaces += '<span id="nombre-usuario"></span>';
     enlaces += '<button id="btn-salir">Cerrar sesión</button>';
   } else {
