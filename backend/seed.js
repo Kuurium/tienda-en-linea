@@ -2,7 +2,7 @@ require('dotenv').config();
 const fs = require('fs');
 const path = require('path');
 const mongoose = require('mongoose');
-const bcrypt = require('bcrypt'); // si tu registro usa bcryptjs, cambia aquí también
+const bcrypt = require('bcryptjs');
 
 const Producto = require('./models/Producto');
 const Usuario = require('./models/Usuario');
