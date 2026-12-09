@@ -73,7 +73,7 @@ exports.crear = async (req, res) => {
 const ESTADOS_VALIDOS = ['pendiente', 'enviado', 'entregado'];
 
 // GET /pedidos  (solo admin)
-const listarTodos = async (req, res) => {
+exports.listarTodos = async (req, res) => {
   try {
     const pedidos = await Pedido.find()
       .populate('usuario', 'nombre email')
@@ -85,7 +85,7 @@ const listarTodos = async (req, res) => {
 };
 
 // PUT /pedidos/:id/estado  (solo admin)
-const cambiarEstado = async (req, res) => {
+exports.cambiarEstado = async (req, res) => {
   try {
     const { estado } = req.body;
 
