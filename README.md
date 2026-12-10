@@ -4,9 +4,6 @@ Proyecto Final · Programación Web Full Stack · Docente: Luis Soto Mirambeaux
 
 Aplicación web de tienda en línea con dos tipos de usuario. El **cliente** se registra, explora el catálogo, arma su carrito, hace pedidos y consulta su historial. El **administrador** gestiona los productos (con foto) y cambia el estado de los pedidos desde un panel.
 
-- Repositorio: https://github.com/Kuurium/tienda-en-linea
-- Video: (pegar aquí el link de YouTube)
-
 ## Integrantes
 
 | Integrante | Matrícula | Área desarrollada |
