@@ -1,6 +1,6 @@
-# Tienda en línea con panel de administración
+# DeskLab - Tienda en línea con panel de administración
 
-Proyecto Final · Programación Web Full Stack · Docente: Luis Soto
+Proyecto Final · Programación Web Full Stack · Docente: Luis Soto Mirambeaux
 
 Aplicación web de tienda en línea con dos tipos de usuario. El **cliente** se registra, explora el catálogo, arma su carrito, hace pedidos y consulta su historial. El **administrador** gestiona los productos (con foto) y cambia el estado de los pedidos desde un panel.
 
@@ -11,10 +11,10 @@ Aplicación web de tienda en línea con dos tipos de usuario. El **cliente** se 
 
 | Integrante | Matrícula | Área desarrollada |
 | --- | --- | --- |
-| (Nombre completo 1) | (matrícula) | Autenticación y usuarios: modelo Usuario, registro, login, JWT, roles, middlewares, navbar, pantallas de registro e inicio de sesión |
-| (Nombre completo 2) | (matrícula) | Productos y catálogo: modelo Producto, CRUD con foto (multer), búsqueda y filtro, pantallas de catálogo y detalle |
-| (Nombre completo 3) | (matrícula) | Carrito y pedidos: modelo Pedido, creación de pedidos, control de stock, historial, pantallas de carrito y Mis pedidos |
-| (Nombre completo 4) | (matrícula) | Panel de administración y documentación: panel admin, estado de pedidos, seed, README e informe |
+| Joseph Alexander Torres Jones | 2025-0991 | Autenticación y usuarios: modelo Usuario, registro, login, JWT, roles, middlewares, navbar, pantallas de registro e inicio de sesión |
+| Franchesca Lebron Custodio | 2025-0976 | Productos y catálogo: modelo Producto, CRUD con foto (multer), búsqueda y filtro, pantallas de catálogo y detalle |
+| Arian Ernesto Romero Piron | 2025-0896 | Carrito y pedidos: modelo Pedido, creación de pedidos, control de stock, historial, pantallas de carrito y Mis pedidos |
+| Carlos Adolfo Carmona Adonis | 2025-1392 | Panel de administración y documentación: panel admin, estado de pedidos, seed, README e informe |
 
 ## Tecnologías
 
