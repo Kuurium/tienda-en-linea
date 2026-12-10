@@ -15,7 +15,7 @@ app.use(express.json());
 
 // Fotos de productos y frontend servidos como archivos estáticos
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
-app.use(express.static(path.join(__dirname, '..', 'frontend')));
+app.use(express.static(path.join(__dirname, '..', 'frontend'), { index: 'login.html' }));
 
 // Rutas de la API
 app.use('/auth', authRoutes);
